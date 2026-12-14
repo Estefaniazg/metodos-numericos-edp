@@ -1,0 +1,37 @@
+== Diferencias finitas (error máx. nodal) ==
+  N=  10  error=8.265e-03
+  N=  20  error=2.059e-03
+  N=  40  error=5.142e-04
+  N=  80  error=1.285e-04
+  N= 160  error=3.213e-05
+  orden observado ≈ 2.00 (teórico 2)
+  prueba con p(x)=1, N=80: error=1.320e-04
+
+== Rayleigh-Ritz (base senoidal) ==
+  N=1  error L∞=2.89e-15
+  N=2  error L∞=2.89e-15
+  N=3  error L∞=2.89e-15
+  N=5  error L∞=2.89e-15
+  (con f=pi^2 sin(pi x) la solución es el primer elemento de la base: caso trivial)
+  Carga constante f=1, exacta u=x(1-x)/2:
+  N= 1  error L∞=5.32e-03
+  N= 3  error L∞=1.48e-03
+  N= 5  error L∞=6.74e-04
+  N= 9  error L∞=2.46e-04
+  N=19  error L∞=6.15e-05
+
+== FEM 1D lineal ==
+  N=  10  error nodal=4.148e-03
+  N=  20  error nodal=1.030e-03
+  N=  40  error nodal=2.572e-04
+  N=  80  error nodal=6.426e-05
+  N= 160  error nodal=1.606e-05
+  orden observado ≈ 2.00
+
+== Spline cúbico natural ==
+  sin(x) en [0,5],   6 nodos: error L∞=5.40e-02
+  sin(x) en [0,5],  11 nodos: error L∞=1.22e-02
+  sin(x) en [0,5],  21 nodos: error L∞=2.97e-03
+  sin(x) en [0,5],  41 nodos: error L∞=7.37e-04
+  coincide manual vs SciPy: True
+  sin(pi x) en [0,1], 11 nodos (BC natural compatibles): error=2.57e-05
